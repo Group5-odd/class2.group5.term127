@@ -11,7 +11,7 @@ const navIo = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
   $$('.top nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
 }), { rootMargin: '-45% 0px -50% 0px' });
-['top', 'blessing', 'patterns', 'everyday'].forEach(id => navIo.observe(document.getElementById(id)));
+$$('.top nav a').forEach(a => navIo.observe($(a.getAttribute('href'))));
 const totop = $('#totop');
 addEventListener('scroll', () => totop.classList.toggle('show', scrollY > innerHeight), { passive: true });
 totop.onclick = () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
