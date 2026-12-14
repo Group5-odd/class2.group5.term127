@@ -1,11 +1,10 @@
-# Slan Tjẹm Bjoóc — Chiếu hoa của người Tày
+# Tjẹm Bjoóc — The Chews
 
-Website kể chuyện về nghề đan chiếu hoa (chiếu cót) của người Tày ở xã Minh Khai, huyện Thạch An, tỉnh Cao Bằng.
+One-page English story about the Tày floral mat of Minh Khai, Thạch An, Cao Bằng, styled as a page of the news site *THE CHEWS* ("choose your news, chew your truth").
 
-- `index.html` — Mở đầu, phim ngắn
-- `quy-trinh.html` — Chương 1: Từ cây giang đến chiếc chiếu (kèm mini game)
-- `hoa-van.html` — Chương 2: Hoa chìm, hoa nổi (trò chơi đan hoa văn 16×16)
-- `y-nghia.html` — Chương 3: Của hồi môn (đố vui, khảo sát)
+Everything is in `index.html` + `style.css` + `app.js`. Open `index.html` or use GitHub Pages.
 
-Mở `index.html` bằng trình duyệt, hoặc bật GitHub Pages (Settings → Pages → Deploy from branch `main`).
-Nhạc nền: thêm file `assets/nhac.mp3` thì nút "♪ Bật nhạc" sẽ hiện.
+- Music: YouTube track (0:23–1:24, looped) — pauses whenever a video is played with sound.
+- Only `cao-vo.mp4` and `go-chieu.mp4` have sound; all other clips are muted.
+- Documentary: replace the `.ph` placeholder inside `#reel` in `index.html` with
+  `<video controls data-sound src="assets/vid/phong-su.mp4"></video>`.
