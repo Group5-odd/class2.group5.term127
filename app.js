@@ -93,11 +93,12 @@ function setSound(v, on) {
   duck(on);
   if (b) { b.setAttribute('aria-pressed', on); b.textContent = on ? '🔇 Mute' : '🔊 Play with sound'; }
 }
-$$('video[data-sound]').forEach(v => {
-  const b = v.parentElement.querySelector('.snd');
-  b.onclick = () => setSound(v, v.muted);
-  // any future video with controls (the documentary) also pauses the music
-  v.addEventListener('volumechange', () => { if (v.controls) duck(!v.muted && !v.paused); });
+$$('.snd').forEach(b => { const v = b.parentElement.querySelector('video'); b.onclick = () => setSound(v, v.muted); });
+// videos with their own controls (the documentary) pause the music while they play with sound
+$$('video[controls]').forEach(v => {
+  let ducked = false;
+  const sync = () => { const on = !v.paused && !v.muted && v.volume > 0; if (on !== ducked) { ducked = on; duck(on); } };
+  ['play', 'pause', 'ended', 'volumechange'].forEach(t => v.addEventListener(t, sync));
 });
 
 /* ---------- art slideshow ---------- */

@@ -7,4 +7,4 @@ Everything is in `index.html` + `style.css` + `app.js`. Open `index.html` or use
 - Music: YouTube track (0:23–1:24, looped) — pauses whenever a video is played with sound.
 - Only `cao-vo.mp4` and `go-chieu.mp4` have sound; all other clips are muted.
 - Documentary: replace the `.ph` placeholder inside `#reel` in `index.html` with
-  `<video controls data-sound src="assets/vid/phong-su.mp4"></video>`.
+  `<video controls src="assets/vid/phong-su.mp4"></video>`.
