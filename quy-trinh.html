@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Từ cây giang đến chiếc chiếu — Slan Tjẹm Bjoóc</title>
+<meta name="claude:search" content="Trang web kể chuyện nhiều chương về nghề đan chiếu hoa (chiếu cót) của người Tày ở Cao Bằng: quy trình từ cây giang đến chiếc chiếu, hoa văn chìm nổi và ý nghĩa của hồi môn. Có video, ảnh thật, hiệu ứng mành tre khi chuyển trang, các trò chơi nhỏ như chặt cây, cạo vỏ, ngâm lạt và tự đan hoa văn trên lưới 16x16, đố vui và khảo sát. Nền tối đan chéo, màu tre vàng và chữ có chân.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">Slan Tjẹm Bjoóc <small>Chiếu hoa Cao Bằng</small></a>
+  <ul>
+    <li><a href="index.html">Mở đầu</a></li>
+    <li><a href="quy-trinh.html">1 · Từ cây giang</a></li>
+    <li><a href="hoa-van.html">2 · Hoa văn</a></li>
+    <li><a href="y-nghia.html">3 · Hồi môn</a></li>
+  </ul>
+  <button class="sound" type="button">♪ Bật nhạc</button>
+  <button class="burger" type="button" aria-label="Mở menu">☰</button>
+</nav>
+
+<header class="hero woven" style="min-height:80svh">
+  <div class="bg" style="background-image:url(assets/img/thu-hoach.jpg)"></div>
+  <div class="inner">
+    <p class="eyebrow fade">Chương 1 · Quy trình</p>
+    <h1 style="font-size:clamp(2.8rem,8vw,6rem)"><span>Từ</span> <span style="animation-delay:.1s">cây</span> <span style="animation-delay:.2s">giang</span></h1>
+    <p class="sub fade">đến chiếc chiếu</p>
+    <p class="lead fade">Bảy bước chuẩn bị lạt trước khi đan. Ở mỗi bước, bạn có thể tự tay làm thử.</p>
+  </div>
+  <span class="scrollcue" aria-hidden="true"></span>
+</header>
+
+<main>
+<section class="block">
+  <div class="wrap">
+    <p class="eyebrow rv">Chuẩn bị</p>
+    <h2 class="rv d1" style="max-width:14ch">Bảy bước để có một sợi lạt</h2>
+    <div class="timeline" style="margin-top:3rem">
+      <span class="fill"></span>
+
+      <article class="step" data-n="1">
+        <div class="s-media media slats"><img src="assets/img/thu-hoach.jpg" alt="Người phụ nữ Tày ngồi bên đống cây giang vừa thu hoạch" loading="lazy"></div>
+        <div>
+          <p class="eyebrow">Bước 1</p><h3>Thu hoạch cây giang</h3>
+          <p>Nguyên liệu phải được lựa chọn kĩ: cây quá già thì không đủ dẻo dai, quá non thì không đủ bền.</p>
+          <div class="game" id="g1">
+            <div class="gt"><span>Thử: chọn cây &amp; chặt</span><button class="reset" type="button">Chơi lại</button></div>
+            <div class="stalks">
+              <button class="stalk" type="button" style="--c:#b7cf73;height:110px" data-k="non" aria-label="Cây non"><small>Non</small></button>
+              <button class="stalk" type="button" style="--c:#6e8f3a;height:150px" data-k="vua" aria-label="Cây vừa tuổi"><small>Vừa tuổi</small></button>
+              <button class="stalk" type="button" style="--c:#8c7a45;height:160px" data-k="gia" aria-label="Cây già"><small>Già</small></button>
+            </div>
+            <p class="msg" aria-live="polite" style="margin-top:2rem">Chạm vào cây bạn chọn để chặt.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-n="2">
+        <div class="s-media media slats"><video data-auto src="assets/vid/cao-vo.mp4" poster="assets/vid/cao-vo.jpg" preload="none" aria-label="Cạo vỏ cây giang bằng dao"></video></div>
+        <div>
+          <p class="eyebrow">Bước 2</p><h3>Cạo vỏ</h3>
+          <p>Lớp vỏ xanh bên ngoài được cạo sạch. Phần dùng được chỉ là lớp bề mặt ngay dưới vỏ, phần ruột bị bỏ đi.</p>
+          <div class="game" id="g2">
+            <div class="gt"><span>Thử: rê chuột / vuốt để cạo vỏ</span><button class="reset" type="button">Chơi lại</button></div>
+            <div class="scrape"><canvas></canvas></div>
+            <div class="bar"><i></i></div>
+            <p class="msg" aria-live="polite">Cạo hết lớp xanh để lộ lớp nan vàng.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-n="3">
+        <div class="s-media media slats"><video data-auto src="assets/vid/tuoc-lat.mp4" poster="assets/vid/tuoc-lat.jpg" preload="none" aria-label="Tước lạt bằng liềm"></video></div>
+        <div>
+          <p class="eyebrow">Bước 3</p><h3>Tước lạt</h3>
+          <p>Lưỡi liềm sắc tách lớp ngoài thành những dải mỏng đều tay. Tay nghề quyết định độ đều của từng sợi.</p>
+          <div class="game" id="g3">
+            <div class="gt"><span>Thử: kéo thanh trượt để tước</span><button class="reset" type="button">Chơi lại</button></div>
+            <div class="peel"></div>
+            <label class="sr" style="font-size:.8rem">Độ dài đã tước<input type="range" min="0" max="100" value="0"></label>
+            <p class="msg" aria-live="polite">Kéo hết chiều dài thân giang.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-n="4">
+        <div class="s-media media slats"><video data-auto src="assets/vid/che-lat.mp4" poster="assets/vid/che-lat.jpg" preload="none" aria-label="Chẻ lạt"></video></div>
+        <div>
+          <p class="eyebrow">Bước 4</p><h3>Chẻ lạt</h3>
+          <p>Mỗi đoạn giang chỉ cho ra <strong>6–15 sợi lạt</strong>. Để có một chiếc chiếu kích thước 1m8 × 2m2, người thợ cần khoảng <strong>3 kg lạt</strong>.</p>
+          <div class="stats" style="grid-template-columns:repeat(3,1fr);margin-top:1.5rem">
+            <div class="stat"><b data-count="15">0</b><span>sợi tối đa / đoạn</span></div>
+            <div class="stat"><b data-count="3">0</b><span>kg lạt / chiếu</span></div>
+            <div class="stat"><b>1,8×2,2</b><span>mét</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-n="5">
+        <div class="s-media media slats"><video data-auto src="assets/vid/phoi-lat.mp4" poster="assets/vid/phoi-lat.jpg" preload="none" aria-label="Phơi lạt trên mái tôn"></video></div>
+        <div>
+          <p class="eyebrow">Bước 5</p><h3>Phơi lạt</h3>
+          <p>Lạt được dàn mỏng trên mái nhà, phơi nắng cho khô và lên màu vàng ngà tự nhiên, thứ màu duy nhất trên tấm chiếu.</p>
+          <div class="game" id="g5">
+            <div class="gt"><span>Thử: kéo mặt trời qua bầu trời</span><button class="reset" type="button">Chơi lại</button></div>
+            <div class="sky"><span class="sun"></span><div class="rack">
+              <i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <input type="range" min="0" max="100" value="0" aria-label="Thời gian phơi trong ngày">
+            <p class="msg" aria-live="polite">Từ sáng đến chiều, lạt đổi màu dần.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-n="6">
+        <div class="s-media media slats"><video data-auto src="assets/vid/ngam-lat.mp4" poster="assets/vid/ngam-lat.jpg" preload="none" aria-label="Ngâm lạt trong chậu nước"></video></div>
+        <div>
+          <p class="eyebrow">Bước 6</p><h3>Ngâm lạt</h3>
+          <p>Trước khi đan, lạt được ngâm nước để mềm, dẻo, uốn không gãy.</p>
+          <div class="game" id="g6">
+            <div class="gt"><span>Thử: giữ nút để ngâm (đừng quá lâu)</span><button class="reset" type="button">Chơi lại</button></div>
+            <div class="basin"><svg viewBox="0 0 300 80" aria-hidden="true"><path d="M10 40 L290 40"/><path d="M10 52 L290 52"/><path d="M10 28 L290 28"/></svg></div>
+            <div class="bar"><i></i></div>
+            <p style="margin-top:.8rem"><button class="g hold" type="button">Giữ để ngâm</button></p>
+            <p class="msg" aria-live="polite">Thả tay khi thanh ở vùng vừa đủ (70–90%).</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="step" data-n="7">
+        <div class="s-media media slats"><img src="assets/img/lat-hoan-chinh.jpg" alt="Bó lạt đã hoàn chỉnh, sẵn sàng để đan" loading="lazy"></div>
+        <div>
+          <p class="eyebrow">Bước 7</p><h3>Lạt hoàn chỉnh</h3>
+          <p>Sau tất cả các bước, người thợ thu được những sợi lạt mỏng, đều, dẻo — sẵn sàng cho công đoạn quan trọng nhất: đan.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <video data-auto src="assets/vid/dan-chieu.mp4" poster="assets/vid/dan-chieu.jpg" preload="none" aria-hidden="true"></video>
+  <div class="txt">
+    <p class="eyebrow">Đan chiếu</p>
+    <h2 class="rv">Đan không hề đơn giản</h2>
+    <p class="rv d1">Cần kĩ thuật đan tay khéo léo theo quy luật để cho ra những hoạ tiết hoa văn khác nhau.</p>
+  </div>
+</section>
+
+<section class="block dark">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow rv">Kĩ thuật · 1</p>
+      <h2 class="rv d1">Khít từng sợi, thẳng từng mép</h2>
+      <p class="rv d2" style="margin-top:1.4rem">Người thợ trước tiên phải đan cho các sợi lạt thật khít vào nhau, gắn chặt để lạt không bị tách rời lỏng lẻo gây méo và xấu sản phẩm. Khi đan, người thợ dùng dao tác động lực lên một thanh gỗ tại những điểm đan chưa khít.</p>
+      <p class="rv d2">Để chiếu có đường viền thẳng tắp, nghệ nhân đan trên nền gạch lát có sẵn đường kẻ thẳng, dựa vào đó để đan những đường nét vuông vức.</p>
+      <div class="game rv d3" id="g7" style="background:rgba(255,255,255,.05);border-color:rgba(244,237,225,.2)">
+        <div class="gt" style="color:var(--mat)"><span>Thử: gõ dao lên thanh gỗ</span><button class="reset" type="button" style="color:inherit">Chơi lại</button></div>
+        <div class="loom"></div>
+        <p style="margin-top:.9rem"><button class="g" type="button" style="border-color:var(--mat);color:var(--mat-l)">Gõ ✦</button></p>
+        <p class="msg" aria-live="polite">Các nan còn hở. Gõ cho khít.</p>
+      </div>
+    </div>
+    <div style="display:grid;gap:1rem">
+      <div class="media slats" style="aspect-ratio:16/10"><video data-auto src="assets/vid/dan-khit.mp4" poster="assets/vid/dan-khit.jpg" preload="none" aria-label="Đan chiếu trên nền gạch hoa"></video></div>
+      <figure><div class="media slats" style="aspect-ratio:4/3"><img src="assets/img/dung-cu.jpg" alt="Dụng cụ đan: dao, liềm, bình xịt nước" loading="lazy"></div>
+      <figcaption class="cap">Dụng cụ đan: dao, liềm và bình xịt giữ ẩm cho lạt.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap split rev">
+    <div>
+      <p class="eyebrow rv">Kĩ thuật · 2</p>
+      <h2 class="rv d1">Chìm và nổi</h2>
+      <p class="rv d2" style="margin-top:1.4rem">Chỉ bằng cách xếp lớp trên dưới, yếu tố chìm nổi, dưới ánh sáng, hoa văn hiện lên. Vẫn là những sợi lạt giống nhau — vậy mà hoa văn thực sự xuất hiện trên mặt chiếu.</p>
+      <p class="rv d2"><strong>Không có nét chìm thì sẽ không thấy nét nổi.</strong> Đó là nghệ thuật kết hợp tài tình của những bậc thầy tạo hình dân tộc Tày.</p>
+      <a class="btn ink rv d3" href="hoa-van.html">Khám phá hoa văn →</a>
+    </div>
+    <div class="media slats" style="aspect-ratio:16/10"><video data-auto src="assets/vid/hoa-van-noi.mp4" poster="assets/vid/hoa-van-noi.jpg" preload="none" aria-label="Cận cảnh tay nghệ nhân đan hoa văn"></video></div>
+  </div>
+</section>
+
+<section class="block paper">
+  <div class="wrap split">
+    <figure><div class="media slats" style="aspect-ratio:3/4"><img src="assets/img/chieu-thanh-pham.jpg" alt="Chiếc chiếu thành phẩm trải trên nền nhà" loading="lazy"></div></figure>
+    <div>
+      <p class="eyebrow rv">Kĩ thuật · 3</p>
+      <p class="big-quote rv d1" style="text-align:left">Ít nhất <strong>một tháng</strong> cho một chiếc chiếu tiêu chuẩn.</p>
+      <p class="rv d2" style="margin-top:1.4rem">Cùng với thời gian chuẩn bị nguyên liệu và thời gian tạo hình, một chiếc chiếu tiêu chuẩn phải mất ít nhất một tháng để cho ra thành phẩm.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap next"><a href="index.html">← Mở đầu</a><a href="hoa-van.html">Chương 2 · Hoa văn →</a></div>
+</main>
+
+<footer class="dark"><div class="wrap"><p>Slan Tjẹm Bjoóc · Chiếu hoa của người Tày</p><p><a href="hoa-van.html">Chương tiếp theo →</a></p></div></footer>
+<script src="app.js"></script>
+<script>
+/* --- G1: pick the right stalk, 3 chops --- */
+(() => {
+  const g = $('#g1'), msg = $('.msg', g); let hits = 0, done = false;
+  const say = (t, ok) => { msg.textContent = t; msg.classList.toggle('ok', !!ok); };
+  $$('.stalk', g).forEach(s => s.addEventListener('click', () => {
+    if (done) return;
+    const k = s.dataset.k;
+    s.classList.remove('shake'); void s.offsetWidth; s.classList.add('shake');
+    if (k === 'non') return say('Cây còn non: lạt sẽ không đủ bền. Chọn cây khác!');
+    if (k === 'gia') return say('Cây đã già: lạt cứng, không đủ dẻo dai. Chọn cây khác!');
+    hits++;
+    if (hits < 3) return say(`Nhát ${hits}/3… chặt tiếp!`);
+    s.classList.add('fall'); done = true; say('Chuẩn! Cây vừa tuổi: vừa dẻo vừa bền.', true);
+  }));
+  $('.reset', g).onclick = () => { hits = 0; done = false; $$('.stalk', g).forEach(s => s.classList.remove('fall')); say('Chạm vào cây bạn chọn để chặt.'); };
+})();
+
+/* --- G2: scratch off the green rind --- */
+(() => {
+  const g = $('#g2'), cv = $('canvas', g), ctx = cv.getContext('2d'), bar = $('.bar i', g), msg = $('.msg', g);
+  let done = false, down = false;
+  function paint() {
+    const r = cv.getBoundingClientRect(); cv.width = r.width; cv.height = r.height;
+    ctx.globalCompositeOperation = 'source-over';
+    const gr = ctx.createLinearGradient(0, 0, 0, cv.height); gr.addColorStop(0, '#5f7d2c'); gr.addColorStop(1, '#3f5a1c');
+    ctx.fillStyle = gr; ctx.fillRect(0, 0, cv.width, cv.height);
+    ctx.fillStyle = 'rgba(0,0,0,.18)'; for (let x = 0; x < cv.width; x += 46) ctx.fillRect(x, 0, 3, cv.height);
+    done = false; bar.style.width = '0%'; msg.classList.remove('ok'); msg.textContent = 'Cạo hết lớp xanh để lộ lớp nan vàng.';
+  }
+  function scrape(e) {
+    if (!down || done) return;
+    const r = cv.getBoundingClientRect();
+    ctx.globalCompositeOperation = 'destination-out'; ctx.fillStyle = '#000';
+    ctx.beginPath(); ctx.arc(e.clientX - r.left, e.clientY - r.top, 22, 0, 7); ctx.fill();
+  }
+  function measure() {
+    const d = ctx.getImageData(0, 0, cv.width, cv.height).data; let clear = 0;
+    for (let i = 3; i < d.length; i += 64) if (d[i] === 0) clear++;
+    const p = Math.min(100, Math.round(clear / (d.length / 64) * 100));
+    bar.style.width = p + '%';
+    if (p > 75 && !done) { done = true; ctx.clearRect(0, 0, cv.width, cv.height); bar.style.width = '100%'; msg.textContent = 'Sạch vỏ! Lộ ra lớp nan vàng dùng để chẻ lạt.'; msg.classList.add('ok'); }
+  }
+  cv.addEventListener('pointerdown', e => { down = true; try { cv.setPointerCapture(e.pointerId); } catch {} scrape(e); });
+  cv.addEventListener('pointermove', scrape);
+  addEventListener('pointerup', () => { if (down) { down = false; measure(); } });
+  $('.reset', g).onclick = paint;
+  new ResizeObserver(paint).observe(cv);
+})();
+
+/* --- G3: peel strips with a slider --- */
+(() => {
+  const g = $('#g3'), box = $('.peel', g), inp = $('input', g), msg = $('.msg', g);
+  const n = 6 + Math.floor(Math.random() * 10); // 6–15 strips per segment, per the brief
+  box.innerHTML = '<i class="strip"></i>'.repeat(n);
+  inp.oninput = () => {
+    const v = +inp.value; box.style.setProperty('--p', v + '%');
+    if (v >= 100) { msg.textContent = `Xong! Đoạn giang này cho ${n} sợi lạt.`; msg.classList.add('ok'); }
+    else { msg.textContent = `Đã tước ${v}%…`; msg.classList.remove('ok'); }
+  };
+  $('.reset', g).onclick = () => { inp.value = 0; inp.oninput(); };
+})();
+
+/* --- G5: drag the sun --- */
+(() => {
+  const g = $('#g5'), sky = $('.sky', g), inp = $('input', g), msg = $('.msg', g);
+  inp.oninput = () => {
+    const v = +inp.value;
+    sky.style.setProperty('--sx', 5 + v * .9 + '%');
+    sky.style.setProperty('--sy', 70 - Math.sin(v / 100 * Math.PI) * 58 + 'px');
+    sky.style.setProperty('--dry', v + '%');
+    msg.textContent = v < 35 ? 'Buổi sáng: lạt còn xanh, còn ẩm.' : v < 100 ? 'Nắng trưa làm lạt ngả màu…' : 'Chiều tà: lạt đã khô, vàng ngà tự nhiên.';
+    msg.classList.toggle('ok', v >= 100);
+  };
+  $('.reset', g).onclick = () => { inp.value = 0; inp.oninput(); };
+})();
+
+/* --- G6: hold to soak --- */
+(() => {
+  const g = $('#g6'), btn = $('.hold', g), bar = $('.bar i', g), msg = $('.msg', g), paths = $$('path', g);
+  let p = 0, timer = null, locked = false;
+  const draw = () => {
+    bar.style.width = p + '%';
+    const bend = Math.min(p, 90) * .35;
+    paths.forEach((el, i) => el.setAttribute('d', `M10 ${28 + i * 12} Q150 ${28 + i * 12 + bend} 290 ${28 + i * 12}`));
+    bar.style.background = p > 90 ? '#a2412c' : p >= 70 ? '#4f6b2e' : '';
+  };
+  const start = e => { if (locked) return; e.preventDefault(); clearInterval(timer); timer = setInterval(() => { p = Math.min(100, p + 1.2); draw(); }, 40); };
+  const stop = () => {
+    if (!timer) return; clearInterval(timer); timer = null;
+    if (p >= 70 && p <= 90) { locked = true; msg.textContent = 'Vừa đủ! Lạt mềm, dẻo, uốn không gãy.'; msg.classList.add('ok'); }
+    else if (p > 90) { msg.textContent = 'Ngâm quá lâu, lạt bị nhũn. Chơi lại nhé.'; }
+    else { msg.textContent = 'Chưa đủ mềm, giữ thêm chút nữa.'; }
+  };
+  btn.addEventListener('pointerdown', start);
+  btn.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) start(e); });
+  btn.addEventListener('keyup', stop);
+  ['pointerup', 'pointerleave', 'pointercancel'].forEach(t => btn.addEventListener(t, stop));
+  $('.reset', g).onclick = () => { p = 0; locked = false; msg.classList.remove('ok'); msg.textContent = 'Thả tay khi thanh ở vùng vừa đủ (70–90%).'; draw(); };
+  draw();
+})();
+
+/* --- G7: tap to tighten weave --- */
+(() => {
+  const g = $('#g7'), loom = $('.loom', g), msg = $('.msg', g); let gap = 8;
+  loom.innerHTML = '<i></i>'.repeat(48);
+  $('button.g', g).onclick = () => {
+    if (gap <= 1) return;
+    gap -= 1.75; loom.style.setProperty('--gap', Math.max(1, gap) + 'px');
+    loom.animate([{ transform: 'translateY(2px)' }, { transform: 'none' }], 120);
+    if (gap <= 1) { msg.textContent = 'Khít rồi! Mặt chiếu phẳng, không méo.'; msg.classList.add('ok'); }
+    else msg.textContent = 'Thêm vài nhát nữa…';
+  };
+  $('.reset', g).onclick = () => { gap = 8; loom.style.setProperty('--gap', '8px'); msg.classList.remove('ok'); msg.textContent = 'Các nan còn hở. Gõ cho khít.'; };
+})();
+</script>
+</body>
+</html>

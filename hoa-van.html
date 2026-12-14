@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hoa chìm, hoa nổi — Slan Tjẹm Bjoóc</title>
+<meta name="claude:search" content="Trang web kể chuyện nhiều chương về nghề đan chiếu hoa (chiếu cót) của người Tày ở Cao Bằng: quy trình từ cây giang đến chiếc chiếu, hoa văn chìm nổi và ý nghĩa của hồi môn. Có video, ảnh thật, hiệu ứng mành tre khi chuyển trang, các trò chơi nhỏ như chặt cây, cạo vỏ, ngâm lạt và tự đan hoa văn trên lưới 16x16, đố vui và khảo sát. Nền tối đan chéo, màu tre vàng và chữ có chân.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html">Slan Tjẹm Bjoóc <small>Chiếu hoa Cao Bằng</small></a>
+  <ul>
+    <li><a href="index.html">Mở đầu</a></li>
+    <li><a href="quy-trinh.html">1 · Từ cây giang</a></li>
+    <li><a href="hoa-van.html">2 · Hoa văn</a></li>
+    <li><a href="y-nghia.html">3 · Hồi môn</a></li>
+  </ul>
+  <button class="sound" type="button">♪ Bật nhạc</button>
+  <button class="burger" type="button" aria-label="Mở menu">☰</button>
+</nav>
+
+<header class="hero woven" style="min-height:80svh">
+  <div class="bg" style="background-image:url(assets/img/hoa-ca-chua.jpg)"></div>
+  <div class="inner">
+    <p class="eyebrow fade">Chương 2 · Hoa văn</p>
+    <h1 style="font-size:clamp(2.8rem,8vw,6rem)"><span>Hoa</span> <span style="animation-delay:.1s">chìm,</span> <span style="animation-delay:.2s">hoa</span> <span style="animation-delay:.3s">nổi</span></h1>
+    <p class="lead fade">Không pha một giọt màu, chỉ bằng ánh sáng rơi trên những thanh nan đan chéo.</p>
+  </div>
+  <span class="scrollcue" aria-hidden="true"></span>
+</header>
+
+<main>
+<section class="block">
+  <div class="narrow">
+    <p class="eyebrow rv">Nghệ thuật tạo hình</p>
+    <p class="big-quote rv d1" style="text-align:left;margin:.6rem 0 2rem">Sáng, tối, nóng, lạnh — xử lý khéo léo trên <strong>một nền màu tự nhiên</strong> của thanh nan.</p>
+    <p class="rv d2 dropcap">Không có sự pha trộn màu sắc, chiếu hoa tạo nên bản sắc riêng của văn hoá truyền thống Tày, khó có thể nhầm lẫn với cách tạo hình hoa văn của các dân tộc khác. Đan chiếu cót không theo một khuôn mẫu cố định: người nghệ nhân vừa đan vừa “lập trình” mẫu hoa văn theo sở thích của mình, hoặc theo yêu cầu của người dùng.</p>
+    <p class="rv d2">Quan trọng nhất là sự chia hình, tạo khối: bông hoa 8 cánh, sóng mây, sóng nước, hoa lê, hoa mận, hoa đào, hoa mai và những loài hoa lạ chỉ có ở rừng núi. Đường nào chìm, đường nào nổi, tất cả hiện lên theo cách sắp xếp nan của người đan.</p>
+  </div>
+</section>
+
+<section class="block dark">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow rv">Thử nghiệm ánh sáng</p>
+      <h2 class="rv d1">Hoa chìm tượng trưng cho đất</h2>
+      <p class="rv d2" style="margin-top:1.2rem">Hoa nổi là bề nổi sắc nét, nhưng nếu không có hoa chìm thì hoa nổi không thể nổi lên được. Hoa chìm còn tượng trưng cho đất — đất ở dưới, nâng đỡ mọi đường nét trên mặt chiếu.</p>
+      <p class="rv d2">Kéo thanh bên dưới để đổi hướng ánh sáng: cùng một tấm chiếu, hoa văn lúc hiện lúc ẩn, “lung linh” như người Tày vẫn tả.</p>
+      <label class="rv d3" style="display:block;margin-top:1.5rem;font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;color:var(--mat)">Hướng ánh sáng
+        <input class="range" id="light" type="range" min="0" max="180" value="40"></label>
+    </div>
+    <div class="rv d1">
+      <div class="lightmat" id="lightmat" aria-label="Mô phỏng hoa văn chiếu dưới ánh sáng" role="img"></div>
+      <p class="cap">Mô phỏng: nan chéo trái (hoa nổi) và nan chéo phải (hoa chìm) phản chiếu ánh sáng khác nhau.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <p class="eyebrow rv">Bộ sưu tập</p>
+    <h2 class="rv d1" style="margin-bottom:2.5rem">Hoạ tiết trên chiếu</h2>
+    <div class="pgal">
+      <figure class="rv"><div class="media slats"><img src="assets/img/hoa-le.jpg" alt="Chiếu hoạ tiết hoa lê với các ô vuông lồng nhau" loading="lazy"></div>
+        <figcaption><b>Hoa lê</b><span>Bóoc mác lì · những ô vuông lồng nhau như cánh hoa lê nở.</span></figcaption></figure>
+      <figure class="rv d1"><div class="media slats"><img src="assets/img/hoa-ca-chua.jpg" alt="Chiếu hoạ tiết hoa cà chua" loading="lazy"></div>
+        <figcaption><b>Hoa cà chua</b><span>Bóoc mác chẻ · bông hoa nhỏ lặp lại thành từng ô.</span></figcaption></figure>
+      <figure class="rv d2"><div class="media slats"><img src="assets/img/chieu-lai-van.jpg" alt="Chiếu hoạ tiết lài vằn" loading="lazy"></div>
+        <figcaption><b>Lài vằn</b><span>Những đường vằn gấp khúc chạy quanh tấm chiếu, thường kết hợp cùng hoa cà chua.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="height:70svh">
+  <video data-auto src="assets/vid/can-canh.mp4" poster="assets/vid/can-canh.jpg" preload="none" aria-hidden="true"></video>
+  <div class="txt"><p class="eyebrow">Cận cảnh</p><h2 class="rv">Bàn cờ</h2><p class="rv d1">Ô sáng, ô tối xen kẽ — hoạ tiết giản dị mà đòi hỏi đếm nan chính xác nhất.</p></div>
+</section>
+
+<section class="block paper" id="tro-choi">
+  <div class="wrap">
+    <p class="eyebrow rv">Trò chơi</p>
+    <h2 class="rv d1">Tự đan một hoa văn</h2>
+    <p class="rv d2" style="max-width:60ch;margin-top:1rem">Chọn một hoa văn mẫu. Bấm (hoặc giữ và kéo) lên lưới 16 × 16 để lật ô thành <strong>nổi</strong> (sáng) hay <strong>chìm</strong> (tối) cho giống mẫu. Đạt 100% là bạn đã “đan” xong!</p>
+    <div class="tabs rv d2" role="group" aria-label="Chọn hoa văn"></div>
+    <div class="pg rv d3">
+      <div class="grid16" id="grid" aria-label="Lưới đan 16 x 16"></div>
+      <div>
+        <p class="eyebrow">Mẫu</p>
+        <div class="target" id="target" style="margin:.6rem 0 1.6rem"></div>
+        <p class="eyebrow">Độ giống</p>
+        <p class="score"><span id="score">0</span>%</p>
+        <p class="msg" id="pmsg" aria-live="polite" style="min-height:1.6em;margin-top:.4rem"></p>
+        <div class="tools">
+          <button class="btn ink" type="button" id="hint" style="margin:0">Gợi ý</button>
+          <button class="btn ink" type="button" id="clear" style="margin:0">Xoá</button>
+          <button class="btn ink" type="button" id="auto" style="margin:0">Xem nghệ nhân đan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap next"><a href="quy-trinh.html">← Từ cây giang</a><a href="y-nghia.html">Chương 3 · Hồi môn →</a></div>
+</main>
+
+<footer class="dark"><div class="wrap"><p>Slan Tjẹm Bjoóc · Chiếu hoa của người Tày</p><p><a href="y-nghia.html">Chương tiếp theo →</a></p></div></footer>
+<script src="app.js"></script>
+<script>
+/* Pattern definitions: f(x,y) → true = nổi (raised). 16×16. */
+const PATTERNS = {
+  'Hoa lê': (x, y) => Math.floor(Math.max(Math.abs(x - 7.5), Math.abs(y - 7.5))) % 2 === 0,
+  'Hoa cà chua': (x, y) => { const d = Math.abs((x % 8) - 3.5) + Math.abs((y % 8) - 3.5); return d < 1.5 || (d > 2.5 && d < 4); },
+  'Bàn cờ': (x, y) => ((x >> 2) + (y >> 2)) % 2 === 0,
+  'Lài vằn': (x, y) => { const t = y % 8; return ((x + (t < 4 ? t : 8 - t)) % 4) < 2; },
+};
+
+/* light demo: 24×12 cells of the "hoa cà chua" motif */
+(() => {
+  const m = $('#lightmat'), r = $('#light');
+  let html = '';
+  for (let y = 0; y < 12; y++) for (let x = 0; x < 24; x++)
+    html += `<i class="${PATTERNS['Hoa cà chua'](x, y) ? 'n' : 'c'}"></i>`;
+  m.innerHTML = html;
+  const upd = () => {
+    const a = +r.value * Math.PI / 180;
+    m.style.setProperty('--bn', (0.78 + 0.32 * Math.cos(a - Math.PI / 4)).toFixed(3));
+    m.style.setProperty('--bc', (0.78 + 0.32 * Math.cos(a - 3 * Math.PI / 4)).toFixed(3));
+  };
+  r.oninput = upd; upd();
+})();
+
+/* pattern game */
+(() => {
+  const grid = $('#grid'), target = $('#target'), tabs = $('.tabs'), scoreEl = $('#score'), msg = $('#pmsg');
+  let cur = 'Hoa lê', cells = [], goal = [], paint = null, autoT = null;
+  grid.innerHTML = '<i></i>'.repeat(256); cells = $$('i', grid);
+  target.innerHTML = '<i></i>'.repeat(256);
+  Object.keys(PATTERNS).forEach(name => {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = name;
+    b.onclick = () => select(name); tabs.append(b);
+  });
+  function select(name) {
+    cur = name; clearInterval(autoT);
+    $$('button', tabs).forEach(b => b.setAttribute('aria-pressed', b.textContent === name));
+    goal = Array.from({ length: 256 }, (_, i) => PATTERNS[name](i % 16, i >> 4));
+    $$('i', target).forEach((c, i) => c.classList.toggle('on', goal[i]));
+    cells.forEach(c => c.classList.remove('on', 'hint'));
+    score();
+  }
+  function score() {
+    const ok = cells.reduce((n, c, i) => n + (c.classList.contains('on') === goal[i]), 0);
+    const pct = Math.round(ok / 2.56);
+    scoreEl.textContent = pct;
+    msg.textContent = pct === 100 ? `Tuyệt vời! Bạn đã đan xong hoa văn ${cur}.` : '';
+    msg.classList.toggle('ok', pct === 100);
+  }
+  const cellAt = e => { const el = document.elementFromPoint(e.clientX, e.clientY); return el && el.parentNode === grid ? el : null; };
+  grid.addEventListener('pointerdown', e => {
+    const c = cellAt(e); if (!c) return; clearInterval(autoT);
+    try { grid.setPointerCapture(e.pointerId); } catch {}
+    paint = !c.classList.contains('on'); c.classList.toggle('on', paint); c.classList.remove('hint'); score();
+  });
+  grid.addEventListener('pointermove', e => {
+    if (paint === null) return; const c = cellAt(e);
+    if (c && c.classList.contains('on') !== paint) { c.classList.toggle('on', paint); c.classList.remove('hint'); score(); }
+  });
+  addEventListener('pointerup', () => (paint = null));
+  $('#hint').onclick = () => {
+    cells.forEach(c => c.classList.remove('hint'));
+    cells.filter((c, i) => c.classList.contains('on') !== goal[i]).slice(0, 12).forEach(c => c.classList.add('hint'));
+  };
+  $('#clear').onclick = () => { clearInterval(autoT); cells.forEach(c => c.classList.remove('on', 'hint')); score(); };
+  $('#auto').onclick = () => {
+    clearInterval(autoT); let row = 0;
+    autoT = setInterval(() => {
+      for (let x = 0; x < 16; x++) cells[row * 16 + x].classList.toggle('on', goal[row * 16 + x]);
+      score(); if (++row === 16) clearInterval(autoT);
+    }, reduce ? 0 : 90);
+  };
+  select(cur);
+})();
+</script>
+</body>
+</html>
