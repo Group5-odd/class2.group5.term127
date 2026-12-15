@@ -200,7 +200,7 @@ button{font-family:var(--ui)}
 @media(max-width:820px){.journey{grid-template-columns:1fr}.jlist{border-right:0;padding-bottom:.4rem}.jview{min-height:0;aspect-ratio:4/5}}
 
 /* ---------- tap-the-mat game ---------- */
-.game{background:var(--green);color:#f4ecdc;border-radius:10px;padding:clamp(1.2rem,4vw,2.4rem);margin-top:3rem;position:relative;overflow:hidden}
+.game{background:linear-gradient(var(--mat) 0 8px,var(--red-d) 8px 14px,transparent 14px) top/100% 22px no-repeat,linear-gradient(transparent calc(100% - 14px),var(--red-d) calc(100% - 14px) calc(100% - 8px),var(--mat) calc(100% - 8px)) bottom/100% 22px no-repeat,repeating-linear-gradient(90deg,transparent 0 46px,rgba(236,214,166,.10) 46px 52px),var(--red);color:#f4ecdc;border-radius:10px;padding:calc(22px + clamp(1rem,3vw,2rem)) clamp(1.2rem,4vw,2.4rem);margin-top:3rem;position:relative;overflow:hidden}
 .game::before{content:"";position:absolute;inset:0;background:var(--weave);opacity:.35;pointer-events:none}
 .game>*{position:relative}
 .game h3{font-size:clamp(1.6rem,4vw,2.3rem);color:#fff}
@@ -258,7 +258,7 @@ button{font-family:var(--ui)}
 .reel .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:1.5rem;background:radial-gradient(#2a2c2f,#111);font-family:var(--ui)}
 .reel .ph b{display:block;font-family:var(--serif);font-size:clamp(1.3rem,3vw,2rem);color:var(--mat-l);margin-bottom:.4rem}
 .rmat{position:absolute;inset:0;z-index:3;touch-action:none;cursor:grab;will-change:clip-path}
-.rmat .face{position:absolute;inset:0;background:url(assets/img/lai-van.jpg) center/cover}
+.rmat .face{position:absolute;inset:0;background:var(--mat) var(--matimg,none) center/var(--tile,160px) repeat;box-shadow:inset 0 0 0 10px var(--red-d),inset 0 0 0 16px var(--mat),inset 0 0 0 20px var(--red)}
 .rmat .face::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.25))}
 .rmat .face::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22px;background:var(--motif) center/22px 22px repeat-x;border-top:3px solid var(--red)}
 .roll{position:absolute;left:0;right:0;height:var(--d,34px);z-index:4;border-radius:999px;pointer-events:none;

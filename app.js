@@ -233,6 +233,17 @@ const PATTERNS = {
 /* ---------- rolling mat over the documentary ---------- */
 {
   const reel = $('#reel'), mat = $('#rmat'), roll = $('#roll'), hint = $('#rhint'), btn = $('#rollBtn');
+  { // draw the mat face as a graphic: pear-blossom tile, raised strips light, recessed dark
+    const S = 10, cv = document.createElement('canvas'), g = cv.getContext('2d');
+    cv.width = cv.height = 16 * S;
+    for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+      const up = PATTERNS.pear.f(x, y);
+      g.fillStyle = up ? '#ecd6a6' : '#a9793f'; g.fillRect(x * S, y * S, S, S);
+      g.strokeStyle = up ? 'rgba(150,105,50,.35)' : 'rgba(60,35,10,.35)'; g.lineWidth = 1.5;
+      for (let k = 2; k < S; k += 3) { g.beginPath(); if (up) { g.moveTo(x * S + k, y * S); g.lineTo(x * S + k, y * S + S); } else { g.moveTo(x * S, y * S + k); g.lineTo(x * S + S, y * S + k); } g.stroke(); }
+    }
+    $('.face', mat).style.setProperty('--matimg', `url(${cv.toDataURL()})`);
+  }
   let p = 0, startY = 0, startP = 0, drag = false, anim;
   const draw = () => {
     mat.style.clipPath = `inset(0 0 ${p * 100}% 0)`;
