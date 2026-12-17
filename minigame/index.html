@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slan Tjẹm Bjoóc — Cao Bằng Traditional Bamboo Mat Craft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1" />
+  <!-- Embed mode for the main story page: minigame/?stage=N shows only that stage's game -->
+  <script>
+    (function () {
+      var s = new URLSearchParams(location.search).get('stage');
+      if (!s) return;
+      var root = document.documentElement;
+      root.className += ' cb-embed';
+      root.setAttribute('data-stage', s);
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.cb-stage').forEach(function (el) { if (el.id !== 'stage-' + s) el.remove(); });
+        var post = function () { parent.postMessage({ cbStage: s, height: Math.ceil(document.documentElement.scrollHeight) }, '*'); };
+        new ResizeObserver(post).observe(document.body);
+        addEventListener('load', post);
+      });
+    })();
+  </script>
+  <style>
+    .cb-embed body { background: transparent; }
+    .cb-embed .cb-rail, .cb-embed .cb-hero, .cb-embed .cb-intro-note, .cb-embed .cb-part-divider,
+    .cb-embed .cb-poll, .cb-embed .cb-footer, .cb-embed .cb-stage-head,
+    .cb-embed #cb-loom-banner a, .cb-embed #cb-sheen-patterns [data-pattern="custom"] { display: none !important; }
+    .cb-embed .cb-article { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+    .cb-embed .cb-stage { margin: 0 !important; padding: 0 !important; }
+  </style>
+</head>
+<body>
+
+  <!-- =======================================================================
+       STICKY CHAPTER & AUDIO RAIL
+       ======================================================================= -->
+  <header class="cb-rail" role="banner">
+    <a class="cb-rail-brand" href="#top">
+      <strong>Slan Tjẹm Bjoóc</strong>
+      <span>Cao Bằng Craft Prototype</span>
+    </a>
+
+    <nav class="cb-rail-nav" aria-label="Craft stages">
+      <a class="cb-rail-link is-active" href="#stage-1" data-stage-link="1">
+        <span class="cb-step-dot" aria-hidden="true"></span>1. Prepare
+      </a>
+      <a class="cb-rail-link" href="#stage-2" data-stage-link="2">
+        <span class="cb-step-dot" aria-hidden="true"></span>2. Cure &amp; Soak
+      </a>
+      <a class="cb-rail-link" href="#stage-3" data-stage-link="3">
+        <span class="cb-step-dot" aria-hidden="true"></span>3. 45° Loom
+      </a>
+      <a class="cb-rail-link" href="#stage-4" data-stage-link="4">
+        <span class="cb-step-dot" aria-hidden="true"></span>4. Hidden Relief
+      </a>
+    </nav>
+
+    <button id="cb-sound-toggle" class="cb-sound-btn" type="button" aria-pressed="true" title="Toggle tactile craft sound effects">
+      <svg id="cb-icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+        <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      </svg>
+      <svg id="cb-icon-sound-off" class="cb-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+        <line x1="23" y1="9" x2="17" y2="15"></line>
+        <line x1="17" y1="9" x2="23" y2="15"></line>
+      </svg>
+      <span id="cb-sound-label">Sound On</span>
+    </button>
+  </header>
+
+  <!-- =======================================================================
+       OPENING STORY HERO
+       ======================================================================= -->
+  <section id="top" class="cb-hero">
+    <canvas id="cb-hero-pattern" class="cb-hero-bg" aria-hidden="true"></canvas>
+    <div class="cb-hero-vignette" aria-hidden="true"></div>
+    <div class="cb-hero-inner">
+      <h1>SLAN TJẸM BJOÓC</h1>
+      <p class="cb-hero-sub">Cao Bằng’s Mind-Woven Bamboo Mats</p>
+      <p class="cb-hero-lead">
+        From wild mountain <em>giang</em> cane stripped down to its supple outer rind, woven at a 45° diagonal with zero dye and aligned razor-straight against ceramic floor tiles—experience the living rhythm of Cao Bằng mat weaving.
+      </p>
+      <a id="cb-enter-story" class="cb-hero-cta" href="#stage-1">
+        Begin the Craft
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="5" x2="12" y2="19"></line>
+          <polyline points="19 12 12 19 5 12"></polyline>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       MAIN EDITORIAL FLOW — 5 AUTHENTIC INTERACTIVE CRAFT STAGES
+       ======================================================================= -->
+  <main class="cb-article">
+    <p class="cb-intro-note">
+      Making a single Cao Bằng mat is a dialogue between mountain material and artisan discipline: <strong>nine patient steps</strong> prepare each paper-thin bamboo strip before weaving begins with two knives, a water mister, a wooden beater, and the straight edge of the floor tiles.
+    </p>
+
+    <div class="cb-part-divider">Part I · Preparing the Giang Strips</div>
+
+    <!-- =====================================================================
+         STAGE 01: FROM CULM TO SUPPLE STRIP (Steps 1–6)
+         ===================================================================== -->
+    <section id="stage-1" class="cb-stage" aria-labelledby="title-stage-1">
+      <div class="cb-stage-head">
+        <div class="cb-stage-title-row">
+          <span class="cb-stage-num">01</span>
+          <h2 id="title-stage-1">From Culm to Supple Strip</h2>
+        </div>
+        <p class="cb-stage-desc">
+          Fresh forest <em>giang</em> is scraped clean of its green skin, cut and split into uniform staves, and stripped of its coarse inner core—keeping only the resilient outer rind. Each strip is peeled paper-thin until it bends in a tight loop without snapping.
+        </p>
+      </div>
+
+      <div class="cb-game" id="cb-game-prep">
+        <div class="cb-beats" id="cb-prep-beats">
+          <span class="cb-beat-pill is-current" data-beat="0">1. Harvest Forest Giang</span>
+          <span class="cb-beat-pill" data-beat="1">2. Scrape Green Skin</span>
+          <span class="cb-beat-pill" data-beat="2">3. Split &amp; Strip Inner Core</span>
+          <span class="cb-beat-pill" data-beat="3">4. Split Thin &amp; Bend-Test</span>
+        </div>
+
+        <div class="cb-game-bar">
+          <p class="cb-game-prompt" id="cb-prep-prompt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+            <span id="cb-prep-prompt-text">Swipe or click the angled cut marks on the 3 mature giang stalks to harvest from the forest</span>
+          </p>
+          <span class="cb-game-meta" id="cb-prep-meta">0 / 3 Harvested</span>
+        </div>
+
+        <div class="cb-canvas-wrap cb-prep-canvas" id="cb-prep-wrap">
+          <canvas id="cb-prep-canvas" aria-label="Interactive giang bamboo preparation workbench"></canvas>
+        </div>
+
+        <div class="cb-canvas-banner" id="cb-prep-banner">
+          <div>
+            <strong>Thin, Supple &amp; Unbreakable.</strong>
+            <span>Pure outer rind ready for sun-curing.</span>
+          </div>
+          <button type="button" class="cb-btn" id="cb-prep-replay">Prepare Another Culm</button>
+        </div>
+
+        <div class="cb-progress-track" aria-hidden="true">
+          <div class="cb-progress-fill" id="cb-prep-bar"></div>
+        </div>
+
+        <div class="cb-game-foot">
+          <p class="cb-status-text" id="cb-prep-status">Harvest only the 3 mature olive-green giang stalks with powdery node rings—leave young shoots to grow.</p>
+          <div class="cb-btn-group">
+            <button type="button" class="cb-btn cb-btn-primary cb-hidden" id="cb-prep-bend-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 18c0-8 4-12 8-12s8 4 8 12"></path>
+              </svg>
+              Run Hand Bend-Test
+            </button>
+            <button type="button" class="cb-btn" id="cb-prep-reset">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         STAGE 02: SUN, CLEAN & OVERNIGHT SOAK (Steps 7–9)
+         ===================================================================== -->
+    <section id="stage-2" class="cb-stage" aria-labelledby="title-stage-2">
+      <div class="cb-stage-head">
+        <div class="cb-stage-title-row">
+          <span class="cb-stage-num">02</span>
+          <h2 id="title-stage-2">Sun-Dry, Pick Clean &amp; Overnight Soak</h2>
+        </div>
+        <p class="cb-stage-desc">
+          Peeled strips are sun-dried outdoors, picked clean of every stray fiber, and submerged in cool water overnight. By morning, the cured <em>giang</em> absorbs just enough moisture to weave tightly without cracking.
+        </p>
+      </div>
+
+      <div class="cb-game" id="cb-game-cure">
+        <div class="cb-beats" id="cb-cure-beats">
+          <span class="cb-beat-pill is-current" data-beat="0">1. Sun-Dry Strips</span>
+          <span class="cb-beat-pill" data-beat="1">2. Pick Stray Fibers</span>
+          <span class="cb-beat-pill" data-beat="2">3. Overnight Water Soak</span>
+        </div>
+
+        <div class="cb-game-bar">
+          <p class="cb-game-prompt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <span id="cb-cure-prompt-text">Guide the highland sun across all five bundles of peeled giang strips</span>
+          </p>
+          <span class="cb-game-meta" id="cb-cure-meta">0 / 5 Dried</span>
+        </div>
+
+        <div class="cb-canvas-wrap cb-cure-canvas" id="cb-cure-wrap">
+          <canvas id="cb-cure-canvas" aria-label="Interactive sun drying, cleaning, and overnight soaking canvas"></canvas>
+        </div>
+
+        <div class="cb-night-bar cb-hidden" id="cb-night-bar">
+          <span class="cb-night-end">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            Dusk · 8 PM
+          </span>
+          <input type="range" id="cb-night-slider" class="cb-angle-range" min="0" max="100" value="0" aria-label="Drag across the night to move the moon to dawn" />
+          <span class="cb-night-end is-dawn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 18a5 5 0 0 0-10 0"></path>
+              <line x1="12" y1="9" x2="12" y2="2"></line>
+              <line x1="4.22" y1="10.22" x2="5.64" y2="11.64"></line>
+              <line x1="1" y1="18" x2="3" y2="18"></line>
+              <line x1="21" y1="18" x2="23" y2="18"></line>
+              <line x1="18.36" y1="11.64" x2="19.78" y2="10.22"></line>
+            </svg>
+            Dawn · 6 AM
+          </span>
+        </div>
+
+        <div class="cb-canvas-banner" id="cb-cure-banner">
+          <div>
+            <strong>Hydrated Overnight.</strong>
+            <span>Dawn arrives—the strips are supple and ready for the loom.</span>
+          </div>
+          <button type="button" class="cb-btn" id="cb-cure-replay">Cure Another Batch</button>
+        </div>
+
+        <div class="cb-game-foot">
+          <p class="cb-status-text" id="cb-cure-status">Sweep your cursor or finger over the drying rack; nudge clouds aside as they drift.</p>
+          <div class="cb-btn-group">
+            <button type="button" class="cb-btn cb-btn-water cb-hidden" id="cb-soak-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+              Submerge Overnight
+            </button>
+            <button type="button" class="cb-btn" id="cb-cure-reset">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cb-part-divider">Part II · The Art of Weaving</div>
+
+    <!-- =====================================================================
+         STAGE 03: THE 45° DIAGONAL LOOM — NONG 1 · 2 · 3 & ARTISAN TOOLKIT
+         ===================================================================== -->
+    <section id="stage-3" class="cb-stage" aria-labelledby="title-stage-3">
+      <div class="cb-stage-head">
+        <div class="cb-stage-title-row">
+          <span class="cb-stage-num">03</span>
+          <h2 id="title-stage-3">The 45° Diagonal Loom: <em>Nong 1 · 2 · 3</em></h2>
+        </div>
+        <p class="cb-stage-desc">
+          Weaving runs on a crisp <strong>45° diagonal</strong>. By alternating over-and-under rules (<em>chìm–nổi</em> and <em>nong 1, nong 2, nong 3</em>), artisans coax classic motifs—<em>Hoa Lê</em>, <em>Hoa Cà Chua</em>, <em>Hoa Mận</em>, and <em>Bàn Cờ</em>—out of undyed strips, misting water to keep them pliable and tapping tight with a wooden beater.
+        </p>
+      </div>
+
+      <div class="cb-game" id="cb-game-loom">
+        <div class="cb-game-bar">
+          <div class="cb-segmented" role="tablist" aria-label="Loom mode">
+            <button type="button" role="tab" id="cb-tab-guided" aria-selected="true">Guided Heritage</button>
+            <button type="button" role="tab" id="cb-tab-free" aria-selected="false">Free Loom (Nong Studio)</button>
+          </div>
+          <span class="cb-game-meta" id="cb-loom-meta">Matched: 0%</span>
+        </div>
+
+        <div class="cb-loom-layout">
+          <div class="cb-canvas-wrap cb-loom-board" id="cb-loom-wrap">
+            <canvas id="cb-loom-canvas" aria-label="Interactive 45-degree diagonal bamboo mat weaving loom"></canvas>
+          </div>
+
+          <div class="cb-loom-side">
+            <!-- Guided Motifs from Reference Photos -->
+            <div class="cb-side-group" id="cb-guided-controls">
+              <span class="cb-side-label">Authentic Cao Bằng Motifs</span>
+              <div class="cb-pills" id="cb-motif-pills">
+                <button type="button" class="cb-pill" data-motif="hoaLe" aria-pressed="true">Hoa Lê (Pear)</button>
+                <button type="button" class="cb-pill" data-motif="banCo" aria-pressed="false">Bàn Cờ (Squares)</button>
+                <button type="button" class="cb-pill" data-motif="hoaCaChua" aria-pressed="false">Hoa Cà Chua</button>
+                <button type="button" class="cb-pill" data-motif="hoaMan" aria-pressed="false">Hoa Mận (Plum)</button>
+              </div>
+              <p class="cb-status-text" style="font-size:0.8rem;">
+                Click or drag across the breathing diamond markers to flip 45° crossings into place.
+              </p>
+            </div>
+
+            <!-- Free Loom Nong 1/2/3 Rule Studio -->
+            <div class="cb-side-group cb-hidden" id="cb-free-controls">
+              <span class="cb-side-label">Weave Rule Brush</span>
+              <div class="cb-pills" id="cb-rule-pills">
+                <button type="button" class="cb-pill" data-rule="flip" aria-pressed="true">Chìm/Nổi</button>
+                <button type="button" class="cb-pill" data-rule="nong1" aria-pressed="false">Nong 1</button>
+                <button type="button" class="cb-pill" data-rule="nong2" aria-pressed="false">Nong 2</button>
+                <button type="button" class="cb-pill" data-rule="nong3" aria-pressed="false">Nong 3</button>
+              </div>
+              <div class="cb-loom-actions" style="margin-top:4px;">
+                <button type="button" class="cb-btn cb-btn-full is-active" id="cb-sym-toggle" aria-pressed="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="12" y1="3" x2="12" y2="21"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <rect x="5" y="5" width="5" height="5" rx="1"></rect>
+                    <rect x="14" y="14" width="5" height="5" rx="1"></rect>
+                  </svg>
+                  <span id="cb-sym-label">4-Way Symmetry: On</span>
+                </button>
+                <button type="button" class="cb-btn" id="cb-loom-invert">Invert</button>
+                <button type="button" class="cb-btn" id="cb-loom-clear">Clear</button>
+              </div>
+            </div>
+
+            <!-- Real Artisan Toolkit: Water Mister & Wooden Beater -->
+            <div class="cb-side-group">
+              <span class="cb-side-label">
+                <span>Artisan Toolkit</span>
+                <span id="cb-moisture-pct" style="font-variant-numeric:tabular-nums;">Moisture 100%</span>
+              </span>
+              <div class="cb-moisture-bar" aria-hidden="true">
+                <div class="cb-moisture-fill" id="cb-moisture-fill"></div>
+              </div>
+              <div class="cb-loom-actions" style="margin-top:4px;">
+                <button type="button" class="cb-btn cb-btn-water cb-btn-full" id="cb-tool-mist" title="Mist water to keep giang strips supple">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                  </svg>
+                  Mist Water
+                </button>
+              </div>
+            </div>
+
+            <!-- Export & Reset -->
+            <div class="cb-side-group">
+              <div class="cb-loom-actions">
+                <button type="button" class="cb-btn cb-btn-primary cb-btn-full" id="cb-loom-export">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  Save My Mat (.PNG)
+                </button>
+                <button type="button" class="cb-btn cb-btn-full" id="cb-loom-reset">Reset Loom</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cb-canvas-banner" id="cb-loom-banner">
+          <div>
+            <strong>Pattern Mastered.</strong>
+            <span>Synced to Stage 4 so you can inspect it under shifting light.</span>
+          </div>
+          <a href="#stage-4" class="cb-btn cb-btn-primary" style="text-decoration:none;">Inspect Relief</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="cb-part-divider">Part III · Optical Finale</div>
+
+    <!-- =====================================================================
+         STAGE 04: FIND THE HIDDEN PATTERN (Directional Light & Viewing Angle)
+         ===================================================================== -->
+    <section id="stage-4" class="cb-stage" aria-labelledby="title-stage-4">
+      <div class="cb-stage-head">
+        <div class="cb-stage-title-row">
+          <span class="cb-stage-num">04</span>
+          <h2 id="title-stage-4">Find the Hidden Pattern</h2>
+        </div>
+        <p class="cb-stage-desc">
+          Because every strip is the same undyed golden <em>giang</em> rind, a finished mat appears deceptively uniform from straight above. Tilt your viewing angle or glide sunlight across the 45° fibers—and watch the embossed flowers rise into crisp 3D relief.
+        </p>
+      </div>
+
+      <div class="cb-game" id="cb-game-sheen">
+        <div class="cb-game-bar">
+          <p class="cb-game-prompt">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+            </svg>
+            Glide across the mat—or slide the viewing angle—to reveal the hidden relief
+          </p>
+          <span class="cb-relief-badge" id="cb-relief-badge">Relief: Subtle</span>
+        </div>
+
+        <div class="cb-canvas-wrap cb-sheen-canvas" id="cb-sheen-wrap">
+          <canvas id="cb-sheen-canvas" aria-label="Interactive directional light relief reveal showcase"></canvas>
+        </div>
+
+        <div class="cb-sheen-controls">
+          <div class="cb-control-row">
+            <label class="cb-control-caption" for="cb-angle-slider">Viewing / Light Angle</label>
+            <input type="range" id="cb-angle-slider" class="cb-angle-range" min="0" max="180" value="90" />
+            <span class="cb-game-meta" id="cb-sheen-angle">90°</span>
+          </div>
+
+          <div class="cb-control-row">
+            <span class="cb-control-caption">Woven Pattern</span>
+            <div class="cb-pills" id="cb-sheen-patterns">
+              <button type="button" class="cb-pill" data-pattern="custom" aria-pressed="false">Your Weave</button>
+              <button type="button" class="cb-pill" data-pattern="hoaLe" aria-pressed="true">Hoa Lê</button>
+              <button type="button" class="cb-pill" data-pattern="banCo" aria-pressed="false">Bàn Cờ</button>
+              <button type="button" class="cb-pill" data-pattern="hoaCaChua" aria-pressed="false">Hoa Cà Chua</button>
+              <button type="button" class="cb-pill" data-pattern="hoaMan" aria-pressed="false">Hoa Mận</button>
+            </div>
+          </div>
+
+          <div class="cb-control-row">
+            <span class="cb-control-caption">Setting</span>
+            <div class="cb-pills" id="cb-sheen-rooms">
+              <button type="button" class="cb-pill" data-room="ceramicTile" aria-pressed="true">Ceramic Tile Floor</button>
+              <button type="button" class="cb-pill" data-room="woodBed" aria-pressed="false">Wooden Bed</button>
+              <button type="button" class="cb-pill" data-room="stiltHouse" aria-pressed="false">Tày Stilt House</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CLOSING READER POLL
+         ===================================================================== -->
+    <section class="cb-poll" id="cb-poll" aria-labelledby="title-poll">
+      <h3 id="title-poll">Which Cao Bằng motif caught your eye most?</h3>
+      <p class="cb-poll-sub" id="cb-poll-sub">Vote to see which traditional 45° weave readers favor.</p>
+      <div class="cb-poll-list" id="cb-poll-list"></div>
+    </section>
+
+    <footer class="cb-footer">
+      Interactive Craft Prototype · Authentic Cao Bằng <em>Slan tjẹm bjoóc</em> Weaving · HTML / CSS / Canvas2D
+    </footer>
+  </main>
+
+  <!-- =======================================================================
+       MODULAR VANILLA JAVASCRIPT ENGINE
+       Each stage is self-contained for easy extraction into your main website
+       ======================================================================= -->
+  <script src="app.js?v=1" defer></script>
+</body>
+</html>
